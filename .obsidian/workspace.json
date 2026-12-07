@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/notes/Robust Reconstruction of Indoor Scenes.md",
+                "file": "content/notes/MASt3R-SfM.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Robust Reconstruction of Indoor Scenes"
+              "title": "MASt3R-SfM"
             }
           }
         ]
@@ -208,9 +208,12 @@
   },
   "active": "53eec1a5a3778d67",
   "lastOpenFiles": [
+    "quartz/static/notes/mast3r2.png",
     "content/notes/DROID-SLAM.md",
-    "quartz/static/notes/droid2.png",
+    "content/notes/MASt3R-SfM.md",
+    "quartz/static/notes/mast3r1.png",
     "content/notes/Robust Reconstruction of Indoor Scenes.md",
+    "quartz/static/notes/droid2.png",
     "quartz/static/notes/droid1.png",
     "quartz/static/notes/robust_rec4.png",
     "quartz/static/notes/robust_rec3.png",
@@ -230,7 +233,6 @@
     "content/notes/systems engineering 1.md",
     "quartz/static/notes/switchable1.png",
     "content/notes/Gaussian vs. Cauchy.md",
-    "Pasted image 20261127150930.png",
     "content/notes/camera backward projection.md",
     "content/notes/asdfr 2.md",
     "content/notes/RPCN 15.md",
@@ -242,7 +244,6 @@
     "content/twente.md",
     "content/notes/seaclear observations.md",
     "file:/Users/costinchitic/Documents/UTwente/2027/Q1/Capita Selecta Robotics/Thesis_Code/FINDINGS.md",
-    "content/notes/HBA.md",
     "content/projects",
     "quartz/static/notes/VGGT.mp4",
     "public/notes/quartz.layout.ts",
