@@ -52,7 +52,7 @@ The hope is that repeated updates converge to a fixed point $\{G^*, d^*\}$, the 
 **Frame graph**: an edge $(i, j)$ means frames $i$ and $j$ see the same part of the scene. The graph is rebuilt after each update, and when the camera returns to a known place, long-range edges are added $\Rightarrow$ loop closure.
 
 <div class="container" style="display: flex; justify-content: center; align-items: center;">
-    <img src="../static/notes/droid1.png" style="max-width: 50%; height: auto;">
+    <img src="../static/notes/droid1.png" style="max-width: 100%; height: auto;">
 </div>
 
 **1. Features and correlation** (from RAFT)

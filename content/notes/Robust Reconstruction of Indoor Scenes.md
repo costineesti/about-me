@@ -73,7 +73,7 @@ $$
 >Instead of building a pairwise registration with near-perfect precision, accept the low precision and fix it with a **global** analysis of the scene.
 
 <div class="container" style="display: flex; justify-content: center; align-items: center;">
-    <img src="../static/notes/robust_rec3.png" style="max-width: 50%; height: auto;">
+    <img src="../static/notes/robust_rec3.png" style="max-width: 100%; height: auto;">
 </div>
 
 # Robust Optimization
@@ -145,7 +145,7 @@ To judge a loop closure, they don't compare poses. They compare **surfaces**: ap
 * **Ablation: replacing the geometric loop closure detection with image-based (DVO SLAM, all frame pairs), or the robust optimization with SC or EM, degrades accuracy significantly.**
 
 <div class="container" style="display: flex; justify-content: center; align-items: center;">
-    <img src="../static/notes/robust_rec4.png" style="max-width: 50%; height: auto;">
+    <img src="../static/notes/robust_rec4.png" style="max-width: 100%; height: auto;">
 </div>
 
 # Limitations
