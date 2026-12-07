@@ -8,7 +8,7 @@ date: 2026-12-07
 This is a method I tried alongside ORB-SLAM3 and [[DROID-SLAM]] on my data. Initially it yielded bad results on a floor since only one mis-registered image ruined the whole trajectory. Any robust back-end would have to reject these gross outliers.
 
 <div class="container" style="display: flex; justify-content: center; align-items: center;">
-    <img src="../static/notes/mast3r1.png" style="max-width: 50%; height: auto;">
+    <img src="../static/notes/mast3r1.png" style="max-width: 100%; height: auto;">
 </div>
 
 [paper](https://arxiv.org/abs/2409.19152), [code](https://github.com/naver/mast3r)
@@ -22,7 +22,7 @@ This is a method I tried alongside ORB-SLAM3 and [[DROID-SLAM]] on my data. Init
 **MASt3R** (preliminaries): given two images, it outputs for each one a **pointmap** (a 3D point per pixel, in the first image's frame), local features and confidence maps. Intrinsics and depth can be read from the pointmap. Sparse matches come from a fast reciprocal nearest-neighbour search on the features.
 
 <div class="container" style="display: flex; justify-content: center; align-items: center;">
-    <img src="../static/notes/mast3r2.png" style="max-width: 50%; height: auto;">
+    <img src="../static/notes/mast3r2.png" style="max-width: 100%; height: auto;">
 </div>
 
 # Method
