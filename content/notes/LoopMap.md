@@ -20,7 +20,7 @@ date: 2026-12-10
 <div class="container" style="display: flex; justify-content: center; align-items: center;">
     <img src="../static/notes/loopmap2.png" style="max-width: 100%; height: auto;">
 </div>
-q
+
 They adapted the input-injected looped-transformer update $S_{k+1} := M(S_k + P)$, where
 
 * $S_k$ is the recurrent state changing across iterations.

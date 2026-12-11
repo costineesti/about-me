@@ -45,3 +45,5 @@ To gather data for this model, they had a pipeline which kept only 800k out of 4
     <img src="../static/notes/vggtomega6.png" style="max-width: 50%; height: auto;">
 </div>
 
+* They signal that extra inputs such as cameras, depths and scale hurt when added during pre-training, but help when added only during fine-tuning -- my situation exactly.
+* strong motion blur, and unstable predictions on noisy indoor data such as ScanNet++
