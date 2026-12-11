@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/notes/Feedforward Reconstruction.md",
+                "file": "content/notes/LoopMap.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Feedforward Reconstruction"
+              "title": "LoopMap"
             }
           },
           {
@@ -222,11 +222,13 @@
   },
   "active": "1caae55808d0fe34",
   "lastOpenFiles": [
-    "content/notes/LoopMap.md",
-    "content/notes/Feedforward Reconstruction.md",
     "content/notes/VGGT-Ω.md",
-    "quartz/static/notes/vggtomega8.png",
+    "content/notes/LoopMap.md",
     "content/notes/ai for robotics 4.md",
+    "content/notes/ai for robotics 5.md",
+    "content/notes/ai for robotics 6.md",
+    "content/notes/Feedforward Reconstruction.md",
+    "quartz/static/notes/vggtomega8.png",
     "quartz/static/notes/vggtomega7.png",
     "quartz/static/notes/vggtomega6.png",
     "vggtomega6.png",
@@ -238,7 +240,6 @@
     "content/notes/ai for robotics 3.md",
     "quartz/static/notes/vggtomega1.png",
     "quartz/static/notes/loopmap2.png",
-    "content/notes/ai for robotics 6.md",
     "file:/Users/costinchitic/Documents/UTwente/3DU/analysis/baselines/report.md",
     "content/notes/DROID-SLAM.md",
     "content/notes/MASt3R-SfM.md",

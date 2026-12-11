@@ -8,7 +8,7 @@ date: 2026-12-10
 [Structure from Motion by Looping a Feedforward Transformer](https://facebookresearch.github.io/loopmap/assets/loopmap.pdf)
 
 <div class="container" style="display: flex; justify-content: center; align-items: center;">
-    <img src="../static/notes/loopmap1.png" style="max-width: 50%; height: auto;">
+    <img src="../static/notes/loopmap1.png" style="max-width: 100%; height: auto;">
 </div>
 
 >[!info] Context
@@ -18,9 +18,9 @@ date: 2026-12-10
 > LoopMap preserves the encoder, aggregator, and heads but turns this single-pass computation into a variable-depth loop.
 
 <div class="container" style="display: flex; justify-content: center; align-items: center;">
-    <img src="../static/notes/loopmap2.png" style="max-width: 50%; height: auto;">
+    <img src="../static/notes/loopmap2.png" style="max-width: 100%; height: auto;">
 </div>
-
+q
 They adapted the input-injected looped-transformer update $S_{k+1} := M(S_k + P)$, where
 
 * $S_k$ is the recurrent state changing across iterations.

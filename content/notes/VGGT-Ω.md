@@ -11,13 +11,7 @@ It's a feed-forward model which takes as input either raw images or a video sequ
 
 It challenges the industry standard for 3D mapping. 
 
-<div class="container" style="display: flex; justify-content: center; align-items: center;">
-    <img src="../static/notes/vggtomega1.png" style="max-width: 50%; height: auto;">
-</div>
-
-<div class="container" style="display: flex; justify-content: center; align-items: center;">
-    <img src="../static/notes/vggtomega8.png" style="max-width: 50%; height: auto;">
-</div>
+<div style="display: flex; justify-content: space-around;"> <div> <img src="../static/notes/vggtomega1.png" alt="flow 1" width="350" height="300"> </div> <div> <img src="../static/notes/vggtomega8.png" alt="flow 2" width="350" height="300"> </div> </div>
 
 The bottleneck is memory. That's why Language Models have models with hundreds of billions of parameters while the original [[VGGT]] I remember is somewhere around 1 billion. To match Language Models in parameters, they employ Scene-Token Attention, Pixel Shuffle Operators and Single Head.. something.
 
